@@ -1,0 +1,6 @@
+# Build a small evaluation
+
+1. Start from representative user examples or permitted project fixtures. Include routine cases and known failures. Add labeled synthetic cases when coverage is thin. Set expected outcomes and required checks before seeing candidate outputs. When there are enough cases, reserve a representative subset for a final comparison and use only the tuning cases to guide revisions.
+2. Pick a repeatable scoring method that matches the chosen metric. Use assertions for objective behavior, runtime measurements for cost or latency, or a rubric with observable criteria and scoring anchors for subjective quality. For example, to maximize extraction accuracy, check each required field against a reference and divide the number of correct fields by the number expected.
+3. Use any available runner that can execute the target prompt with fresh context for each case. If the metric needs a judge, score anonymized outputs with the same rubric and judge settings. Keep the judge separate from the run that generated each output and vary presentation order for pairwise comparisons.
+4. Record the cases, scoring rules, run settings, and per-case outcomes. Treat the trial results as preliminary when cases are sparse, synthetic, or judged subjectively.
